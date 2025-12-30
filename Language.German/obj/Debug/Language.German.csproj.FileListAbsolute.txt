@@ -1,0 +1,9 @@
+C:\modularis_all_test\test_3\Language.German\bin\Debug\Language.German.dll
+C:\modularis_all_test\test_3\Language.German\bin\Debug\Language.German.pdb
+C:\modularis_all_test\test_3\Language.German\bin\Debug\Language.Interface.dll
+C:\modularis_all_test\test_3\Language.German\bin\Debug\Language.Interface.pdb
+C:\modularis_all_test\test_3\Language.German\obj\Debug\Language.German.csproj.AssemblyReference.cache
+C:\modularis_all_test\test_3\Language.German\obj\Debug\Language.German.csproj.CoreCompileInputs.cache
+C:\modularis_all_test\test_3\Language.German\obj\Debug\Language.8A13F03E.Up2Date
+C:\modularis_all_test\test_3\Language.German\obj\Debug\Language.German.dll
+C:\modularis_all_test\test_3\Language.German\obj\Debug\Language.German.pdb

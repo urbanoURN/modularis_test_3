@@ -1,0 +1,9 @@
+C:\modularis_all_test\test_3\Language.Italian\bin\Debug\Language.Italian.dll
+C:\modularis_all_test\test_3\Language.Italian\bin\Debug\Language.Italian.pdb
+C:\modularis_all_test\test_3\Language.Italian\bin\Debug\Language.Interface.dll
+C:\modularis_all_test\test_3\Language.Italian\bin\Debug\Language.Interface.pdb
+C:\modularis_all_test\test_3\Language.Italian\obj\Debug\Language.Italian.csproj.AssemblyReference.cache
+C:\modularis_all_test\test_3\Language.Italian\obj\Debug\Language.Italian.csproj.CoreCompileInputs.cache
+C:\modularis_all_test\test_3\Language.Italian\obj\Debug\Language.6C847322.Up2Date
+C:\modularis_all_test\test_3\Language.Italian\obj\Debug\Language.Italian.dll
+C:\modularis_all_test\test_3\Language.Italian\obj\Debug\Language.Italian.pdb

@@ -1,0 +1,9 @@
+C:\modularis_all_test\test_3\Language.Japanese\bin\Debug\Language.Japanese.dll
+C:\modularis_all_test\test_3\Language.Japanese\bin\Debug\Language.Japanese.pdb
+C:\modularis_all_test\test_3\Language.Japanese\bin\Debug\Language.Interface.dll
+C:\modularis_all_test\test_3\Language.Japanese\bin\Debug\Language.Interface.pdb
+C:\modularis_all_test\test_3\Language.Japanese\obj\Debug\Language.Japanese.csproj.AssemblyReference.cache
+C:\modularis_all_test\test_3\Language.Japanese\obj\Debug\Language.Japanese.csproj.CoreCompileInputs.cache
+C:\modularis_all_test\test_3\Language.Japanese\obj\Debug\Language.CB79C67C.Up2Date
+C:\modularis_all_test\test_3\Language.Japanese\obj\Debug\Language.Japanese.dll
+C:\modularis_all_test\test_3\Language.Japanese\obj\Debug\Language.Japanese.pdb

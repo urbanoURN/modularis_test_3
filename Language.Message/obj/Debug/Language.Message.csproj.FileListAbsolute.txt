@@ -1,0 +1,27 @@
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Example.Mensajes\bin\Debug\Language.Message.dll
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Example.Mensajes\bin\Debug\Language.Message.pdb
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Example.Mensajes\bin\Debug\Language.Interface.dll
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Example.Mensajes\bin\Debug\Language.Interface.pdb
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Example.Mensajes\obj\Debug\Language.Message.csproj.AssemblyReference.cache
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Example.Mensajes\obj\Debug\Language.Message.csproj.CoreCompileInputs.cache
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Example.Mensajes\obj\Debug\Language.Message.csproj.CopyComplete
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Example.Mensajes\obj\Debug\Language.Message.dll
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Example.Mensajes\obj\Debug\Language.Message.pdb
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Language.Message\bin\Debug\Language.Message.dll
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Language.Message\bin\Debug\Language.Message.pdb
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Language.Message\bin\Debug\Language.Interface.dll
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Language.Message\bin\Debug\Language.Interface.pdb
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Language.Message\obj\Debug\Language.Message.csproj.AssemblyReference.cache
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Language.Message\obj\Debug\Language.Message.csproj.CoreCompileInputs.cache
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Language.Message\obj\Debug\Language.Message.csproj.CopyComplete
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Language.Message\obj\Debug\Language.Message.dll
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Language.Message\obj\Debug\Language.Message.pdb
+C:\modularis_all_test\test_3\Language.Message\bin\Debug\Language.Message.dll
+C:\modularis_all_test\test_3\Language.Message\bin\Debug\Language.Message.pdb
+C:\modularis_all_test\test_3\Language.Message\bin\Debug\Language.Interface.dll
+C:\modularis_all_test\test_3\Language.Message\bin\Debug\Language.Interface.pdb
+C:\modularis_all_test\test_3\Language.Message\obj\Debug\Language.Message.csproj.AssemblyReference.cache
+C:\modularis_all_test\test_3\Language.Message\obj\Debug\Language.Message.csproj.CoreCompileInputs.cache
+C:\modularis_all_test\test_3\Language.Message\obj\Debug\Language.E414E35B.Up2Date
+C:\modularis_all_test\test_3\Language.Message\obj\Debug\Language.Message.dll
+C:\modularis_all_test\test_3\Language.Message\obj\Debug\Language.Message.pdb

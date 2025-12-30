@@ -1,0 +1,9 @@
+C:\modularis_all_test\test_3\Language.Spanish\bin\Debug\Language.Spanish.dll
+C:\modularis_all_test\test_3\Language.Spanish\bin\Debug\Language.Spanish.pdb
+C:\modularis_all_test\test_3\Language.Spanish\bin\Debug\Language.Interface.dll
+C:\modularis_all_test\test_3\Language.Spanish\bin\Debug\Language.Interface.pdb
+C:\modularis_all_test\test_3\Language.Spanish\obj\Debug\Language.Spanish.csproj.AssemblyReference.cache
+C:\modularis_all_test\test_3\Language.Spanish\obj\Debug\Language.Spanish.csproj.CoreCompileInputs.cache
+C:\modularis_all_test\test_3\Language.Spanish\obj\Debug\Language.6F2C6CD4.Up2Date
+C:\modularis_all_test\test_3\Language.Spanish\obj\Debug\Language.Spanish.dll
+C:\modularis_all_test\test_3\Language.Spanish\obj\Debug\Language.Spanish.pdb

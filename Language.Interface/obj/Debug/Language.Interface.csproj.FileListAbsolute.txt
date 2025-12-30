@@ -1,0 +1,17 @@
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Example.Interfaces\bin\Debug\Language.Interface.dll
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Example.Interfaces\bin\Debug\Language.Interface.pdb
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Example.Interfaces\obj\Debug\Language.Interface.csproj.CoreCompileInputs.cache
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Example.Interfaces\obj\Debug\Language.Interface.dll
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Example.Interfaces\obj\Debug\Language.Interface.pdb
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Language.Interface\bin\Debug\Language.Interface.dll
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Language.Interface\bin\Debug\Language.Interface.pdb
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Language.Interface\obj\Debug\Language.Interface.csproj.CoreCompileInputs.cache
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Language.Interface\obj\Debug\Language.Interface.dll
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Language.Interface\obj\Debug\Language.Interface.pdb
+C:\Users\developer\Desktop\Modularis Technical Test - Languages\Language.Interface\obj\Debug\Language.Interface.csproj.AssemblyReference.cache
+C:\modularis_all_test\test_3\Language.Interface\bin\Debug\Language.Interface.dll
+C:\modularis_all_test\test_3\Language.Interface\bin\Debug\Language.Interface.pdb
+C:\modularis_all_test\test_3\Language.Interface\obj\Debug\Language.Interface.csproj.AssemblyReference.cache
+C:\modularis_all_test\test_3\Language.Interface\obj\Debug\Language.Interface.csproj.CoreCompileInputs.cache
+C:\modularis_all_test\test_3\Language.Interface\obj\Debug\Language.Interface.dll
+C:\modularis_all_test\test_3\Language.Interface\obj\Debug\Language.Interface.pdb
